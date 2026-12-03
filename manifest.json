@@ -1,0 +1,7 @@
+{
+  "versionCode": 11,
+  "versionName": "0.1.11",
+  "sourceCommit": "cddc6490e08f428e1861a18b4b319ba2d567f4cd",
+  "android": {"versionCode": 11, "url": "https://raw.githubusercontent.com/rig1Lucid/aiMic-updates/main/aiMic.apk", "sha256": "b4b61954f4938ac2a245481635d0d1958d1876212531834e4b963bda6efad4ae"},
+  "windows": {"versionCode": 11, "url": "https://raw.githubusercontent.com/rig1Lucid/aiMic-updates/main/receiver.zip", "sha256": "ea441c6b6a65181ecc987a3087fadcebeae0fb34abc45951cd5c70dc617672f5"}
+}
