@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "0.1.12",
-  "sourceCommit": "ca11363f1387965494e476c0d860b820c0f3e44d",
-  "android": {"versionCode": 12, "url": "https://raw.githubusercontent.com/rig1Lucid/aiMic-updates/main/aiMic.apk", "sha256": "fde05df2763935c832d916135a6fece28c6e17793b8a68c21da416b8e93c250a"},
-  "windows": {"versionCode": 12, "url": "https://raw.githubusercontent.com/rig1Lucid/aiMic-updates/main/receiver.zip", "sha256": "053221069b9436d3d7f2579f75263316f5f36c9e7a487e9a2774212b79737988"}
+  "versionCode": 13,
+  "versionName": "0.1.13",
+  "sourceCommit": "5f8ab54321a04791548b65c68c6ce56a5b9ba266",
+  "android": {"versionCode": 13, "url": "https://raw.githubusercontent.com/rig1Lucid/aiMic-updates/main/aiMic.apk", "sha256": "ac0224c0dd0ac28c0e4a4a1f3d4b7f4b41e47914472899829814a30b6f1ad08d"},
+  "windows": {"versionCode": 13, "url": "https://raw.githubusercontent.com/rig1Lucid/aiMic-updates/main/receiver.zip", "sha256": "2f1400089fa78edf14473c26b877de5e2865af8319dc01f17547c495a9dc4152"}
 }
